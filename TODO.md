@@ -3,18 +3,18 @@
 ## Phase 1: 基盤構築（1-2週間）
 
 ### 1. プロジェクト初期設定
-- [ ] GitHubリポジトリ作成
-- [ ] .gitignoreファイル作成（Python/Node.js用）
-- [ ] プロジェクトディレクトリ構造の作成
-- [ ] docker-compose.yml作成（ローカル開発環境用）
-- [ ] .env.exampleファイル作成
+- [x] GitHubリポジトリ作成
+- [x] .gitignoreファイル作成（Python/Node.js用）
+- [x] プロジェクトディレクトリ構造の作成
+- [x] docker-compose.yml作成（ローカル開発環境用）
+- [x] .env.exampleファイル作成
 
 ### 2. バックエンド基盤構築
-- [ ] backend/ディレクトリ作成
-- [ ] Python仮想環境セットアップ
-- [ ] requirements.txt作成（FastAPI, SQLAlchemy, Pydantic等）
-- [ ] FastAPIプロジェクト初期化
-- [ ] プロジェクト構造作成（collectors/, api/, db/, analyzer/）
+- [x] backend/ディレクトリ作成
+- [x] Python仮想環境セットアップ
+- [x] requirements.txt作成（FastAPI, SQLAlchemy, Pydantic等）
+- [x] FastAPIプロジェクト初期化
+- [x] プロジェクト構造作成（collectors/, api/, db/, analyzer/）
 
 ### 3. フロントエンド基盤構築
 - [ ] Next.js 14プロジェクト作成（TypeScript, Tailwind CSS）
