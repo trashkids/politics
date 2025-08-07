@@ -17,10 +17,10 @@
 - [x] プロジェクト構造作成（collectors/, api/, db/, analyzer/）
 
 ### 3. フロントエンド基盤構築
-- [ ] Next.js 14プロジェクト作成（TypeScript, Tailwind CSS）
-- [ ] shadcn/ui セットアップ
-- [ ] 基本レイアウトコンポーネント作成
-- [ ] 環境変数設定（.env.local）
+- [x] Next.js 14プロジェクト作成（TypeScript, Tailwind CSS）
+- [x] shadcn/ui セットアップ
+- [x] 基本レイアウトコンポーネント作成
+- [x] 環境変数設定（.env.local）
 
 ### 4. データベース設計・構築
 - [ ] Supabaseプロジェクト作成
